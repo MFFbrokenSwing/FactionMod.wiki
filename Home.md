@@ -16,7 +16,7 @@ Where `Side` is **Server** or **Client**, `mod version` is the version of the mo
 
 ## Configuration
 
-* Modify language file
+* [Modify language file](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Modify-language)
 * Factions settings
 
 ## Use the mod
