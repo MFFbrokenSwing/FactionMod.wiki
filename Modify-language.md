@@ -1,4 +1,3 @@
-# Modify language
 The default language of the mod is the english, but you can translate the messages sent using the configuration file. The configuration file can be found at `[server-directory]/config/factionmod/configuration.json`. Open the file, it's a JSON file, you should have an object as root, then create a child object named `language`, like this : 
 
 	{
