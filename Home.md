@@ -30,4 +30,4 @@ Where `Side` is **Server** or **Client**, `mod version` is the version of the mo
 ## You're a developper
 
 * Create you own zones
-* Events
+* [Events](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Events)
