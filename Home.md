@@ -25,6 +25,7 @@ Where `Side` is **Server** or **Client**, `mod version` is the version of the mo
 * [Admin command](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Admin-command)
 * [Warzone command](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Warzone-command)
 * [Safezone command](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Safezone-command)
+* [Freload command](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Freload-command)
 
 ## You're a developper
 
