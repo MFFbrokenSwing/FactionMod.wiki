@@ -45,6 +45,8 @@ When you are in a faction you can perform some of these commands (permissions ca
 
 `/faction chest` : opens the chest of your faction. You need the permission **SHOW_CHEST**.
 
+`/faction desc <faction description>` : changes the description of the faction, following the same rules as the creation of the faction. You need the permission **CHANGE_DESCRIPTION**.
+
 ##### You're the owner of a faction
 
 When you're the owner of a faction you can execute all the commands and more (you have all the permissions) :
