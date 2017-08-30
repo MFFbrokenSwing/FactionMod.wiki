@@ -15,3 +15,5 @@ Then just add the translations in this language object, link keys to their value
 	}
 
 The default language configuration can be found [here](https://github.com/MFFbrokenSwing/FactionModV2/blob/master/translations/english/configuration.json), every keys are listed. If you think that your translation is good enough to be shared, then create a PR to add it to the sources.
+
+*More informations will be added in the future*
