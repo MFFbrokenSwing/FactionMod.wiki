@@ -18,6 +18,7 @@ Where `Side` is **Server** or **Client**, `mod version` is the version of the mo
 
 * [Modify language file](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Modify-language)
 * [Faction's settings](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Faction's-setting)
+* [Zones options](https://github.com/MFFbrokenSwing/FactionModV2/wiki/Zones)
 
 ## Use the mod
 
