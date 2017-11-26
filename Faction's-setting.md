@@ -10,6 +10,7 @@ All these settings need to be defined in the configuration file. The configurati
 * **The maximum of damages a faction can have** (*max_faction_damages*, default : 15) : it's an integer, the damages of a faction can't exceed the specified number.
 * **The damages needed to unclaim the chunk of an other faction** (*damages_needed_to_counter_claim*, default : 5) : it's an integer, you can unclaim the chunk of a faction if the damages of the faction are equal to or higher than the specified number.
 * **The delay before any teleportation** - including home - (*teleportation_delay*, default : 10) : the time the player has to wait before the teleportation.
+* **The friendly fire** (*disable_friendly_fire*, default : true) : set this to true will disable the friendly fire
 
 In the same configuration file, you can find the **experience** category.
 
