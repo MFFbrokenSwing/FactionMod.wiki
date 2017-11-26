@@ -47,6 +47,8 @@ When you are in a faction you can perform some of these commands (permissions ca
 
 `/faction desc <faction description>` : changes the description of the faction, following the same rules as the creation of the faction. You need the permission **CHANGE_DESCRIPTION**.
 
+`/faction link recruit <the link>` : sets the recruit link for the faction. This link will be sent to players trying to join the faction without being invited (the faction has to be closed ofc). You need the permission **INVITE_USER**.
+
 ##### You're the owner of a faction
 
 When you're the owner of a faction you can execute all the commands and more (you have all the permissions) :
