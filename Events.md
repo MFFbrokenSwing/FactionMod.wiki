@@ -33,6 +33,9 @@ This event is fired when the grade of a player changes.
 ###### LeaveFactionEvent
 This event is fired when a player leaves a faction.
 
+###### RecruitLinkChanged
+This event is fired when a faction changes his recruit link.
+
 ###### SetHomeEvent
 ```Cancelable``` This event is fired when a player is attempting to change the location of the home of a faction. Cancel this event will prevent the changement of the home position.
 
